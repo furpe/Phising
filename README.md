@@ -1,16 +1,9 @@
-# React + Vite
+#Zerar API pelo terminal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+curl -X POST "https://api.counterapi.dev/v2/davi-furlan-pereira-colegio-raphael-di-santos-team-4165/first-counter-4165/set?value=0" \
+  -H "Authorization: Bearer ut_7VvlqlBV4AZvrSAfaXe75xGvJwYIUYeko3L00mwQ"
 
-Currently, two official plugins are available:
+#Zerar API pelo codigo 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+// Mude o final de "first-counter-4165" para "segundo-counter-4165" ou algo novo
+const API_BASE = "https://api.counterapi.dev/v2/davi-furlan-pereira-colegio-raphael-di-santos-team-4165/segundo-counter-4165";
